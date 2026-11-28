@@ -1,9 +1,9 @@
 'use client';
 
 import Image from 'next/image';
-import {AnimatePresence,motion,useInView,useMotionValue,useReducedMotion,useSpring} from 'motion/react';
+import {AnimatePresence,motion,useMotionValue,useReducedMotion,useSpring} from 'motion/react';
 import {useEffect,useRef,useState,type CSSProperties,type PointerEvent} from 'react';
-import {useHeroMotionDisabled,usePageVisible} from './motion-environment';
+import {useInView,useHeroMotionDisabled,usePageVisible} from './motion-environment';
 
 const archiveScenes=[
  {title:'Diplopiia',src:'/assets/diplopiia-wide.webp',position:'72% 45%',ambient:'#315e86'},

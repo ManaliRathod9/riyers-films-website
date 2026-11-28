@@ -1,11 +1,12 @@
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {chromium} from 'playwright-core';
+const base=process.env.TEST_BASE_URL||'http://localhost:3100';
 assert.deepEqual(await readFile('/Users/manali/Downloads/Watch.webp'),await readFile('public/assets/images/watch-theatre.webp'),'supplied image preserved byte-for-byte');
 const browser=await chromium.launch({headless:true,executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'});
 try{
 const page=await browser.newPage({viewport:{width:1440,height:1000}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
-await page.goto('http://localhost:3100/watch');await page.waitForTimeout(1500);
+await page.goto((base+'/watch'));await page.waitForTimeout(1500);
 const image=page.locator('img[src="/assets/images/watch-theatre.webp"]');assert.ok(await image.evaluate(e=>e.complete&&e.naturalWidth===1200&&e.naturalHeight===630));
 const r=await image.boundingBox();assert.ok(Math.abs(r.width/r.height-1200/630)<.01);
 const selectors=['[data-watch-zoom]','[class*="projector"]','[class*="screenLight"]','[class*="playCircle"]'];

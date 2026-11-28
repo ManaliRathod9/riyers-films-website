@@ -87,24 +87,7 @@
   {
     "width": 390,
     "route": "/about",
-    "violations": [
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "description": "Elements must meet minimum color contrast ratio thresholds",
-        "nodes": [
-          [
-            "#about-team > header > .eyebrow"
-          ],
-          [
-            ".oMjiPq_profile:nth-child(1) > .oMjiPq_profileCopy > .oMjiPq_role"
-          ],
-          [
-            ".oMjiPq_profile:nth-child(1) > .oMjiPq_profileCopy > details > summary > span"
-          ]
-        ]
-      }
-    ]
+    "violations": []
   },
   {
     "width": 390,

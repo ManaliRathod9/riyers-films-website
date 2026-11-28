@@ -160,7 +160,7 @@
 .collaborate-link{display:inline-flex;align-items:center;gap:15px;min-height:44px;position:relative;z-index:1}
 .collaborate-link svg{transition:transform .25s}
 .collaborate-link:hover svg{transform:translate(3px,-3px)}
-@media(max-width:700px){.site-header{height:78px;padding-inline:24px}.site-header nav{padding-top:calc(90px + env(safe-area-inset-top));padding-bottom:env(safe-area-inset-bottom);min-height:100dvh}.site-header nav a{min-height:44px;display:flex;align-items:center}.site-header nav a::after{bottom:5px}}
+@media(max-width:700px){.site-header{height:78px;padding-inline:24px}.site-header nav{padding-top:16px;padding-bottom:max(20px,env(safe-area-inset-bottom));max-height:calc(100dvh - 78px)}.site-header nav a{flex:none;min-height:44px;display:flex;align-items:center}.site-header nav a::after{bottom:5px}}
 @media(prefers-reduced-motion:reduce){.site-header nav a::after,.collaborate-link svg{transition:none}}
 
 .studio-footer .footer-bottom button{border:0;padding:8px 0;min-height:44px;color:#c8ad9d;font-size:12px;text-decoration:underline;text-underline-offset:4px}
@@ -173,12 +173,12 @@
 @media(prefers-reduced-motion:reduce){.about-hero-image img{animation:none!important;transform:none!important}}
 
 /* Watch's final editorial link closes the page without a full section-sized tail. */
-.watch-trailers{padding-bottom:calc(var(--section-footer-gap) - var(--footer-entry-space) - 1px)}
+.watch-trailers .trailer-list{margin-bottom:clamp(16px,2vw,24px)}
 .watch-channel{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:24px;border-top:1px solid var(--line)}
 .watch-channel p{font:400 clamp(24px,2.4vw,34px)/1.1 var(--serif);color:var(--white)}
 .watch-channel a{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:50px;padding:11px 18px;border:1px solid #c8ad9d88;color:var(--white);font-size:13px;white-space:nowrap;transition:background .3s,border-color .3s,box-shadow .3s}
-.watch-channel a:hover{background:#702b3b44;border-color:#c8ad9d;box-shadow:0 0 24px #c8ad9d1c}
-.watch-channel a svg:last-child{transition:transform .3s}.watch-channel a:hover svg:last-child{transform:translate(3px,-3px)}
+.watch-channel a:is(:hover,:focus-visible){background:#702b3b44;border-color:#c8ad9d;box-shadow:0 0 24px #c8ad9d1c}
+.watch-channel a svg:last-child{transition:transform .3s}.watch-channel a:is(:hover,:focus-visible) svg:last-child{transform:translate(3px,-3px)}
 @media(max-width:700px){:root{--section-space:40px;--section-footer-gap:28px;--footer-entry-space:12px}.watch-channel{align-items:flex-start;flex-direction:column;gap:18px;padding-top:20px}.watch-channel a{width:100%}}
 @media(prefers-reduced-motion:reduce){.watch-channel a,.watch-channel a svg:last-child{transition:none}}
 /* Shared handoff from the final content section into the end-credit footer. */
@@ -187,3 +187,8 @@ main > .section:last-child,main > .film-world > .section:last-of-type{padding-bo
 
 /* Adjacent sections share one rhythm instead of stacking two full section gaps. */
 main > .section + .section{padding-top:0}
+
+/* Keep titles balanced at narrow widths without changing the display face. */
+.section-heading h2,.footer-cta-title{text-wrap:balance}
+.site-header.solid{background:#080b12f5}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

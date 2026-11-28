@@ -1,11 +1,10 @@
 'use client';
 
 import Image from 'next/image';
-import {useInView} from 'motion/react';
 import {useEffect,useRef,useState,type PointerEvent} from 'react';
 import {ArrowUpRight,Mail,MapPin,Phone} from 'lucide-react';
 import {SocialIcon} from './footer';
-import {useHeroMotionDisabled,usePageVisible} from './motion-environment';
+import {useInView,useHeroMotionDisabled,usePageVisible} from './motion-environment';
 import {site} from '@/data/content';
 import styles from './contact-experience.module.css';
 
@@ -24,7 +23,7 @@ export function ContactExperience(){
  const inquiry=`mailto:satish@riyersfilms.com?subject=${encodeURIComponent(topic+'  -  Riyers Films')}&body=${encodeURIComponent('Hello Riyers Films,\n\nI would like to discuss '+topic.toLowerCase()+'.\n\nProject / idea:\n\nTimeline:\n\nName:\nContact details:\n')}`;
  return <div className={styles.desk} ref={root} data-contact-paused={motionPaused}>
  <section ref={hero} className={styles.hero} aria-labelledby="contact-title" onPointerMove={move} onPointerLeave={reset}>
-  <div ref={art} className={styles.art} data-contact-parallax><div className={styles.zoom} data-contact-zoom><Image src="/assets/team-about2.webp" alt="An original Riyers Films discussion with script pages in hand" fill priority sizes="(max-width: 700px) 100vw, 62vw"/></div></div>
+  <div ref={art} className={styles.art} data-contact-parallax><div className={styles.zoom} data-contact-zoom><Image src="/assets/images/contact-hero.webp" alt="A woman talking on the phone while working on a laptop" fill priority unoptimized sizes="100vw"/></div></div>
   <div className={styles.ambient} aria-hidden="true"/><div className={styles.shade} aria-hidden="true"/><div className={styles.grain} aria-hidden="true"/>
   <div className={styles.copy}><p className="eyebrow">A conversation is where it begins</p><h1 id="contact-title"><span>Let’s create</span><span>something</span><em>meaningful.</em></h1><p className={styles.intro}>For collaborations, film projects, partnerships, or creative discussions.</p><div className={styles.actions}><a href="mailto:satish@riyersfilms.com"><Mail size={19} aria-hidden="true"/>Email us<ArrowUpRight className={styles.arrow} size={17} aria-hidden="true"/></a><a href="https://wa.me/917208102083"><WhatsAppIcon/>WhatsApp<ArrowUpRight className={styles.arrow} size={17} aria-hidden="true"/></a></div></div>
   <div className={styles.heroBottom}><span>The Director’s Desk</span></div>

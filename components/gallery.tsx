@@ -2,10 +2,10 @@
 import {useEffect,useRef,useState,type CSSProperties} from 'react';
 import Link from 'next/link';
 import {ChevronLeft,ChevronRight,Pause,Play,Search,Grid2X2,GalleryHorizontalEnd} from 'lucide-react';
-import {motion,useReducedMotion,useInView} from 'motion/react';
+import {motion,useReducedMotion} from 'motion/react';
 import {films,moods,themes,type Film} from '@/data/content';
 import {Art,Label} from './ui';
-import {usePageVisible} from './motion-environment';
+import {useInView,usePageVisible} from './motion-environment';
 export function FilmCard({film,watch=false}:{film:Film;watch?:boolean}){return <article className="film-card"><Link href={`/films/${film.slug}`} className="poster-link"><Art src={watch&&film.slug==='diplopiia'?'/assets/diplopia_poster.webp':film.poster} alt={`${film.title} original artwork`} contain sizes="(max-width: 600px) 45vw, (max-width: 1000px) 30vw, 23vw"/><span className="poster-cta">Explore film</span></Link><Label>{film.metadata}</Label><h3><Link href={`/films/${film.slug}`}>{film.title}</Link></h3><p>{film.description}</p>{watch&&<div className="watch-actions">{film.videos.map(v=><a key={v.url} href={v.url} target="_blank" rel="noopener noreferrer"><Play size={14}/>{v.label}<span className="sr-only"> on YouTube (new tab)</span></a>)}</div>}</article>}
 export function FilmGallery({items=films,autoPlay=false}:{items?:Film[];autoPlay?:boolean}){
  const autoplayDelay=800;
@@ -13,6 +13,7 @@ export function FilmGallery({items=films,autoPlay=false}:{items?:Film[];autoPlay
  const [step,setStep]=useState(0);
  const [restart,setRestart]=useState(0);
  const [userPaused,setUserPaused]=useState(false);
+ const [keyboardFocus,setKeyboardFocus]=useState(false);
  const [touching,setTouching]=useState(false);
  const stage=useRef<HTMLDivElement>(null);
  const touchStart=useRef({x:0,y:0});
@@ -23,7 +24,7 @@ export function FilmGallery({items=films,autoPlay=false}:{items?:Film[];autoPlay
  const count=items.length;
  const active=count?((step%count)+count)%count:0;
  const film=items[active];
- const running=autoPlay&&count>1&&inView&&pageVisible&&!reduced&&!userPaused&&!touching;
+ const running=autoPlay&&count>1&&inView&&pageVisible&&!reduced&&!userPaused&&!touching&&!keyboardFocus;
  // Exactly one timeout. Any interaction, slide change or visibility change
  // cancels it; resuming starts a fresh interval shared with the progress bar.
  useEffect(()=>{
@@ -42,6 +43,8 @@ export function FilmGallery({items=films,autoPlay=false}:{items?:Film[];autoPlay
  // Only offstage, fully transparent slots are mounted/unmounted.
  const slots=Array.from({length:Math.min(count,7)},(_,i)=>i-Math.floor(Math.min(count,7)/2));
  return <div className="universe" data-active-index={active} data-autoplay={running?'running':'paused'} style={{'--film-color':themes[film.slug],'--carousel-delay':`${autoplayDelay}ms`,'--carousel-transition':`${transitionDuration}s`} as CSSProperties}
+  onFocus={event=>{if(event.target.matches(':focus-visible'))setKeyboardFocus(true)}}
+  onBlur={event=>{if(!event.currentTarget.contains(event.relatedTarget))setKeyboardFocus(false)}}
   onTouchStart={()=>setTouching(true)} onTouchEnd={()=>setTouching(false)} onTouchCancel={()=>setTouching(false)}>
   <div ref={stage} className="gallery-stage" role="region" aria-roledescription="carousel" aria-label="Film universe. Use left and right arrow keys to explore." tabIndex={0}
    onKeyDown={e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();move(e.key==='ArrowRight'?1:-1)}}}

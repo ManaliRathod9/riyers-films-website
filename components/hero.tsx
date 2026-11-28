@@ -1,11 +1,11 @@
 'use client';
 
-import {useRef,type PointerEvent} from 'react';
+import {useEffect,useRef,type PointerEvent} from 'react';
 import Link from 'next/link';
-import {motion,useAnimationFrame,useInView,useMotionValue,useReducedMotion} from 'motion/react';
+import {cancelFrame,frame,motion,useMotionValue,useReducedMotion} from 'motion/react';
 import {Art,Button,Label} from './ui';
 import {Teaser} from './video';
-import {useFinePointer,usePageVisible,useHeroMotionDisabled} from './motion-environment';
+import {useInView,useFinePointer,usePageVisible,useHeroMotionDisabled} from './motion-environment';
 
 export function Hero(){
  const hero=useRef<HTMLElement>(null);
@@ -26,30 +26,34 @@ export function Hero(){
  const firstX=useMotionValue(0),firstY=useMotionValue(0),secondX=useMotionValue(0),secondY=useMotionValue(0);
  // One active-time clock drives every continuous effect. Pausing freezes the
  // current frame (including pointer damping) rather than resetting transforms.
- useAnimationFrame((_time,delta)=>{
+ useEffect(()=>{
   if(!running)return;
-  const dt=Math.min(delta,64);
-  clock.current+=dt;
-  const t=clock.current/1000;
-  const ease=1-Math.exp(-dt/180);
-  const target=finePointer?cursor.current:{x:0,y:0};
-  cursorCurrent.current.x+=(target.x-cursorCurrent.current.x)*ease;
-  cursorCurrent.current.y+=(target.y-cursorCurrent.current.y)*ease;
-  scale.set(1+.0225*(1-Math.cos(t*Math.PI/12)));
-  panX.set(cursorCurrent.current.x*7);
-  panY.set(cursorCurrent.current.y*5+Math.sin(t*Math.PI/4)*2);
-  lightX.set(Math.sin(t*Math.PI/8)*12);
-  lightY.set(Math.cos(t*Math.PI/11)*5);
-  lightOpacity.set(.55+.18*Math.sin(t*Math.PI/7));
-  const grainFrame=Math.floor(t*8);
-  grainX.set((grainFrame*7%5)-2);grainY.set((grainFrame*3%5)-2);
-  scrollY.set(Math.sin(t*Math.PI/1.6)*3);
-  scrollOpacity.set(.7+.25*Math.sin(t*Math.PI/1.6));
-  [[firstX,firstY],[secondX,secondY]].forEach(([x,y],i)=>{
-   const magnetic=finePointer?magnetTargets.current[i]:{x:0,y:0};
-   x.set(x.get()+(magnetic.x-x.get())*ease);y.set(y.get()+(magnetic.y-y.get())*ease);
-  });
- });
+  const tick=({delta}:{delta:number})=>{
+   const dt=Math.min(delta,64);
+   clock.current+=dt;
+   const t=clock.current/1000;
+   const ease=1-Math.exp(-dt/180);
+   const target=finePointer?cursor.current:{x:0,y:0};
+   cursorCurrent.current.x+=(target.x-cursorCurrent.current.x)*ease;
+   cursorCurrent.current.y+=(target.y-cursorCurrent.current.y)*ease;
+   scale.set(1+.0225*(1-Math.cos(t*Math.PI/12)));
+   panX.set(cursorCurrent.current.x*7);
+   panY.set(cursorCurrent.current.y*5+Math.sin(t*Math.PI/4)*2);
+   lightX.set(Math.sin(t*Math.PI/8)*12);
+   lightY.set(Math.cos(t*Math.PI/11)*5);
+   lightOpacity.set(.55+.18*Math.sin(t*Math.PI/7));
+   const grainFrame=Math.floor(t*8);
+   grainX.set((grainFrame*7%5)-2);grainY.set((grainFrame*3%5)-2);
+   scrollY.set(Math.sin(t*Math.PI/1.6)*3);
+   scrollOpacity.set(.7+.25*Math.sin(t*Math.PI/1.6));
+   [[firstX,firstY],[secondX,secondY]].forEach(([x,y],i)=>{
+    const magnetic=finePointer?magnetTargets.current[i]:{x:0,y:0};
+    x.set(x.get()+(magnetic.x-x.get())*ease);y.set(y.get()+(magnetic.y-y.get())*ease);
+   });
+  };
+  frame.update(tick,true);
+  return()=>cancelFrame(tick);
+ },[running,finePointer,scale,panX,panY,lightX,lightY,lightOpacity,grainX,grainY,scrollY,scrollOpacity,firstX,firstY,secondX,secondY]);
  function track(e:PointerEvent<HTMLElement>){
   if(!running||!finePointer||e.pointerType!=='mouse')return;
   const rect=e.currentTarget.getBoundingClientRect();

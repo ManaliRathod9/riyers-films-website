@@ -2,10 +2,9 @@
 
 import Image from 'next/image';
 import Link from 'next/link';
-import {useInView} from 'motion/react';
 import {useEffect,useRef,useState,type CSSProperties,type PointerEvent} from 'react';
 import {ArrowDown} from 'lucide-react';
-import {useHeroMotionDisabled,usePageVisible} from './motion-environment';
+import {useInView,useHeroMotionDisabled,usePageVisible} from './motion-environment';
 import {displayCopy} from '@/data/display-copy';
 import {site,awardArt} from '@/data/content';
 import styles from './awards-experience.module.css';

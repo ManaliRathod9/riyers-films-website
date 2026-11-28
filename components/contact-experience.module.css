@@ -4,3 +4,11 @@
 @media(max-width:1000px){.hero{min-height:620px}.copy{max-width:490px}.copy h1{font-size:72px}.art{left:32%}.contact{gap:4vw}.inquiry{padding-left:4vw}.socials{gap:6px}}
 @media(max-width:700px){.hero{height:auto;min-height:790px;padding:345px 24px 80px;align-items:flex-end}.art{inset:76px -15px auto -15px;height:340px}.zoom img{object-position:center 40%}.shade{background:linear-gradient(0deg,#0b0d10 44%,#0b0d1080 58%,transparent 77%)}.copy h1{font-size:clamp(55px,12.5vw,76px)}.copy :global(.eyebrow){font-size:10px;letter-spacing:.12em}.intro{font-size:15px;margin:20px 0}.heroBottom{left:24px;right:24px;bottom:12px}.heroBottom>span{font-size:10px}.actions a{padding:12px 14px;gap:8px}.contact{grid-template-columns:1fr;padding:var(--section-space) 24px var(--section-footer-gap);gap:40px}.inquiry{border-left:0;border-top:1px solid #dec39a33;padding:35px 0 0}.contact h2{font-size:43px}.details address .email{font-size:29px}.socials{gap:14px}.socials a{font-size:13px}}
 @media(prefers-reduced-motion:reduce){.desk *{animation:none!important;transition:none!important}.art{transform:none}.contact[data-ready=true]{opacity:1;transform:none}}
+
+/* Full-bleed contact portrait with a soft handoff into the copy area. */
+.art{inset:-2%;mask-image:linear-gradient(90deg,transparent 0,#000 30%,#000 100%)}
+.zoom img{object-position:66% 48%}
+.shade{background:linear-gradient(90deg,#0b0d10 12%,#0b0d10ed 35%,#0b0d1080 52%,transparent 76%),linear-gradient(0deg,#0b0d10 0%,transparent 33%,transparent 82%,#0b0d1066)}
+@keyframes deskZoom{from{transform:scale(1)}to{transform:scale(1.035)}}
+@keyframes deskTitle{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@media(max-width:700px){.art{inset:70px -4% 190px;height:auto;mask-image:linear-gradient(0deg,transparent 0,#000 30%,#000 100%)}.zoom img{object-position:69% center}.shade{background:linear-gradient(0deg,#0b0d10 38%,#0b0d10e8 50%,#0b0d1040 72%,#0b0d1022 100%)}}

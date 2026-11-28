@@ -1,11 +1,10 @@
 'use client';
 
 import Image from 'next/image';
-import {useInView} from 'motion/react';
 import {useEffect,useRef,useState,type MouseEvent,type PointerEvent} from 'react';
 import {Play,X,Maximize,Minimize} from 'lucide-react';
 import {films} from '@/data/content';
-import {useHeroMotionDisabled,usePageVisible} from './motion-environment';
+import {useInView,useHeroMotionDisabled,usePageVisible} from './motion-environment';
 import styles from './watch-hero.module.css';
 
 // Preserve the original catalogue destination; only derive the player URL.

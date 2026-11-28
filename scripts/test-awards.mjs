@@ -2,11 +2,24 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 assert.deepEqual(await readFile('/Users/manali/Downloads/awards-hero.webp'),await readFile('public/assets/images/awards-hero.webp'),'supplied trophy preserved byte-for-byte');
 import {chromium} from 'playwright-core';
+const base=process.env.TEST_BASE_URL||'http://localhost:3100';
 const browser=await chromium.launch({headless:true,executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'});
 const page=await browser.newPage({viewport:{width:1440,height:900}});
 const errors=[];page.on('pageerror',e=>errors.push(e.message));
-await page.goto('http://localhost:3100/awards',{waitUntil:'domcontentloaded'});
-const revealEarly=await page.locator('h1 em').evaluate(e=>getComputedStyle(e).transform);await page.waitForTimeout(1700);assert.notEqual(await page.locator('h1 em').evaluate(e=>getComputedStyle(e).transform),revealEarly,'headline reveal progresses');
+await page.goto((base+'/awards'),{waitUntil:'domcontentloaded'});
+const headlineSamples=await page.locator('h1 em').evaluate(element=>{
+ const animation=element.getAnimations().find(item=>item.animationName.includes('awardReveal'));
+ if(!animation)throw new Error('Expected the headline entrance animation');
+ const previousTime=animation.currentTime;
+ const {delay,duration}=animation.effect.getTiming();
+ animation.currentTime=delay+20;
+ const start=getComputedStyle(element).transform;
+ animation.currentTime=delay+Number(duration);
+ const end=getComputedStyle(element).transform;
+ animation.currentTime=previousTime;
+ return [start,end];
+});
+assert.notEqual(...headlineSamples,'headline entrance changes over its timeline');
 const hero=page.locator('section').first();
 assert.equal(await hero.locator('img').getAttribute('src'),'/assets/images/awards-hero.webp');assert.equal(await hero.locator('img').getAttribute('alt'),'');assert.equal(await hero.getByText('After the Sunset',{exact:true}).count(),0,'no false film-specific caption');assert.equal(await hero.locator('img').evaluate(e=>getComputedStyle(e).objectFit),'contain','complete image contained');
 assert.ok((await hero.boundingBox()).height>=540&&(await hero.boundingBox()).height<=630,'hero 60–70vh');
@@ -25,9 +38,9 @@ assert.ok(await page.locator('img').evaluateAll(imgs=>imgs.every(i=>i.complete&&
 await page.screenshot({path:'docs/awards-gallery.png',fullPage:true});
 for(const a of await page.locator('a[href="/films/after-the-sunset"]').all())assert.equal(await a.getAttribute('href'),'/films/after-the-sunset');
 await page.getByRole('link',{name:'Explore the film',exact:true}).click();await page.waitForURL('**/films/after-the-sunset');assert.match(await page.locator('h1').innerText(),/After the Sunset/);
-await page.goto('http://localhost:3100/awards',{waitUntil:'networkidle'});await page.waitForTimeout(1600);await page.screenshot({path:'docs/awards-desktop.png'});
+await page.goto((base+'/awards'),{waitUntil:'networkidle'});await page.waitForTimeout(1600);await page.screenshot({path:'docs/awards-desktop.png'});
 for(const width of [768,390,320]){await page.setViewportSize({width,height:844});await page.reload({waitUntil:'networkidle'});await page.waitForTimeout(1400);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true,`no overflow at ${width}`);assert.ok(await page.locator('h1').evaluate(e=>{const r=e.getBoundingClientRect();return r.left>=0&&r.right<=innerWidth}),`headline fits at ${width}`);if(width===390)await page.screenshot({path:'docs/awards-mobile.png'});}
 await page.emulateMedia({reducedMotion:'reduce'});await page.reload({waitUntil:'networkidle'});assert.equal(await page.evaluate(()=>document.getAnimations().filter(a=>a.playState==='running').length),0,'reduced motion stops animation');assert.equal(await page.locator('[data-paused]').getAttribute('data-paused'),'true');assert.equal(await page.locator('article').first().evaluate(e=>getComputedStyle(e).opacity),'1','reduced motion content visible');
 await page.getByRole('button',{name:'Open navigation'}).click();assert.equal(await page.getByRole('navigation',{name:'Primary navigation'}).getByRole('link').count(),6);await page.keyboard.press('Escape');assert.equal(await page.getByRole('button',{name:'Open navigation'}).getAttribute('aria-expanded'),'false');assert.ok(await page.locator('img').evaluateAll(imgs=>imgs.every(i=>i.hasAttribute('alt'))));
-const staticPage=await browser.newPage({javaScriptEnabled:false});await staticPage.goto('http://localhost:3100/awards');assert.equal(await staticPage.locator('article').count(),2);assert.equal(await staticPage.locator('article').first().evaluate(e=>getComputedStyle(e).opacity),'1','award content visible without JavaScript');await staticPage.close();
+const staticPage=await browser.newPage({javaScriptEnabled:false});await staticPage.goto((base+'/awards'));assert.equal(await staticPage.locator('article').count(),2);assert.equal(await staticPage.locator('article').first().evaluate(e=>getComputedStyle(e).opacity),'1','award content visible without JavaScript');await staticPage.close();
 assert.deepEqual(errors,[]);await browser.close();console.log('Awards browser checks passed: live animations, parallax, automatic motion, reveals, hover, images, film navigation, desktop/tablet/mobile, reduced motion, no browser errors.');

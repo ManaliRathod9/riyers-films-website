@@ -1,12 +1,13 @@
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright-core';
+const base=process.env.TEST_BASE_URL||'http://localhost:3100';
 
 const browser=await chromium.launch({headless:true,executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'});
 const sizes=[['desktop',1440,900,4],['tablet',768,1024,2],['mobile',390,844,1]];
 const expectedSocials=['https://www.instagram.com/riyersfilms','https://www.youtube.com/riyersfilms','https://www.facebook.com/riyersfilms','https://www.imdb.com/name/nm6645181/?ref_=ext_shr_lnk'];
 for(const [name,width,height,columns] of sizes){
  const page=await browser.newPage({viewport:{width,height}});const errors=[];page.on('console',m=>{if(m.type()==='error')errors.push(m.text())});
- await page.goto('http://localhost:3100',{waitUntil:'networkidle'});const footer=page.locator('footer');await footer.scrollIntoViewIfNeeded();await page.waitForTimeout(900);
+ await page.goto(base,{waitUntil:'networkidle'});const footer=page.locator('footer');await footer.scrollIntoViewIfNeeded();await page.waitForTimeout(900);
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true,`${name}: horizontal overflow`);
  const grid=await page.locator('.footer-grid').evaluate(e=>getComputedStyle(e).gridTemplateColumns.split(' ').length);assert.equal(grid,columns,`${name}: footer column count`);
  assert.deepEqual(await page.locator('.footer-socials a').evaluateAll(a=>a.map(x=>x.href)),expectedSocials,`${name}: social destinations`);

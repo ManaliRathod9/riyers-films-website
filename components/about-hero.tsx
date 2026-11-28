@@ -1,9 +1,9 @@
 'use client';
 
 import Image from 'next/image';
-import {motion,useInView,useMotionValue,useReducedMotion,useSpring} from 'motion/react';
+import {motion,useMotionValue,useReducedMotion,useSpring} from 'motion/react';
 import {useRef,type PointerEvent} from 'react';
-import {useHeroMotionDisabled,usePageVisible} from './motion-environment';
+import {useInView,useHeroMotionDisabled,usePageVisible} from './motion-environment';
 
 export function AboutHero(){
  const hero=useRef<HTMLElement>(null);
