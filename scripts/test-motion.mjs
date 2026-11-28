@@ -8,9 +8,13 @@ try{
  const errors=[];
  page.on('pageerror',error=>errors.push(error.message));
  page.on('console',message=>{if(message.type()==='error')errors.push(message.text())});
+ await page.addInitScript(()=>localStorage.setItem('riyers-hero-motion-disabled','true'));
  await page.goto(base);
  await page.locator('.cinematic-hero[data-motion="running"]').waitFor();
  assert.equal(await page.locator('.hero-motion-control').count(),0);
+ assert.equal(await page.getByRole('button',{name:/motion/i}).count(),0,'manual motion toggle is absent');
+ assert.equal(await page.getByText('Studio archive',{exact:true}).count(),0,'Studio Archive is absent');
+ assert.equal(await page.evaluate(()=>localStorage.getItem('riyers-hero-motion-disabled')),null,'obsolete saved motion preference is cleared');
  const image=page.locator('.hero-parallax');
  const transform=()=>image.evaluate(element=>getComputedStyle(element).transform);
  let before=await transform();

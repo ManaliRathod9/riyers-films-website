@@ -14,6 +14,8 @@ for(const [name,width,height,columns] of sizes){
  assert.equal(await page.locator('.footer-socials svg').count(),8,`${name}: platform and external icons`);
  assert.equal(await page.locator('.footer-contact a').evaluateAll(a=>a.map(x=>x.getAttribute('href')).join('|')),'mailto:satish@riyersfilms.com|tel:+917208102083');
  assert.equal(await page.locator('.footer-cta-link').getAttribute('href'),'/contact');assert.equal(await page.getByRole('link',{name:/back to top/i}).getAttribute('href'),'#top');
+ assert.equal(await footer.getByText('Studio archive',{exact:true}).count(),0,`${name}: Studio Archive removed`);
+ assert.equal(await footer.getByRole('button',{name:/motion/i}).count(),0,`${name}: manual motion toggle removed`);
  for(const link of await footer.locator('a').all()){await link.focus();assert.equal(await link.evaluate(e=>e===document.activeElement),true,`${name}: footer link focus`)}
  await page.getByRole('link',{name:/back to top/i}).click();await page.waitForFunction(()=>scrollY<30,null,{timeout:4000});assert.ok(await page.evaluate(()=>scrollY)<30,`${name}: back to top`);
  assert.deepEqual(errors,[],`${name}: console errors`);await page.close();
