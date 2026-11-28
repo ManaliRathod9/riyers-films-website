@@ -1,0 +1,41 @@
+import assert from 'node:assert/strict';
+import {chromium} from 'playwright-core';
+
+const base=process.env.TEST_BASE_URL||'http://localhost:3000';
+const browser=await chromium.launch({headless:true,executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'});
+try{
+ const page=await browser.newPage({viewport:{width:1440,height:900}});
+ const errors=[];
+ page.on('pageerror',error=>errors.push(error.message));
+ page.on('console',message=>{if(message.type()==='error')errors.push(message.text())});
+ await page.goto(base);
+ await page.locator('.cinematic-hero[data-motion="running"]').waitFor();
+ assert.equal(await page.locator('.hero-motion-control').count(),0);
+ const image=page.locator('.hero-parallax');
+ const transform=()=>image.evaluate(element=>getComputedStyle(element).transform);
+ let before=await transform();
+ await page.waitForTimeout(900);
+ assert.notEqual(await transform(),before,'home hero starts automatically');
+ await page.locator('.cinematic-hero').hover();
+ before=await transform();
+ await page.waitForTimeout(900);
+ assert.notEqual(await transform(),before,'home hero continues on hover');
+ await page.locator('#universe').scrollIntoViewIfNeeded();
+ const carousel=page.locator('.universe');
+ const active=()=>carousel.getAttribute('data-active-index').then(Number);
+ const initial=await active();
+ await page.waitForTimeout(1000);
+ assert.notEqual(await active(),initial,'carousel auto advances at its existing interval');
+ await page.getByRole('button',{name:'Pause automatic slides'}).click();
+ const paused=await active();
+ await page.waitForTimeout(1100);
+ assert.equal(await active(),paused,'carousel pause control works');
+ await page.getByRole('button',{name:'Resume automatic slides'}).click();
+ await page.waitForTimeout(1100);
+ assert.notEqual(await active(),paused,'carousel play control works');
+ const current=await active();
+ await page.getByRole('button',{name:'Next film'}).click();
+ assert.equal(await active(),(current+1)%8,'carousel next arrow works');
+ assert.deepEqual(errors,[]);
+ console.log('Motion passes: homepage runs automatically and on hover; decorative control absent; carousel autoplay, pause/play and next arrow work; no browser errors.');
+}finally{await browser.close()}

@@ -1,0 +1,80 @@
+{
+  "about": [
+    "Riyers Studios is an independent film and storytelling studio based in Mumbai, founded by Satish Ramamoorthy (Riyers) & Shreya Rastogi, filmmakers who combine realism, psychology, and human intimacy in their narratives.",
+    "With more than a decade of experience in film making, photography, and script writing, Riyers Films is dedicated to bringing stories to life through the art of visual storytelling. From capturing the perfect shot to crafting compelling out of the box narratives, our passion for creativity knows no bounds."
+  ],
+  "services": [
+    "Independent Films",
+    "Shorts & Docu-dramas",
+    "Vertical Horror Stories",
+    "Corporate Visuals",
+    "Photography & Creative Media"
+  ],
+  "team": [
+    {
+      "name": "Satish Ramamoorthy",
+      "role": "Writer · Director · Producer · Founder",
+      "bio": "Having been involved with some of the popular Indian television serials of that time as a publicity photographer he made his debut as an Assistant Director to eminent film director, Ramesh Talwar, in the telefilms. Riyers Films, was founded by Satish Ramamoorthy when he was a Photographer, Writer, Visualizer in 2014, initially, to handle photography assignments and advertising projects.",
+      "image": "/assets/team-satish.webp"
+    },
+    {
+      "name": "Shreya Rastogi",
+      "role": "Writer · Director · Creative Producer · Co-founder",
+      "bio": "Shreya is a joint partner in Riyers Films. With extensive experience in various departments such as production design, assisting in direction, casting director, voice-overs, and script consulting, she is a committed team member. Additionally, Shreya is a journalist and television news anchor. She has also ventured into modeling and has experience in both Hindi and English theater as well as film.",
+      "image": "/assets/team-shreya.webp"
+    },
+    {
+      "name": "Dipak Shinde",
+      "role": "Creative support · Production",
+      "bio": "The go-to man. With loads of experience in trouble shooting the most complex problems. Also the Creative Support. Dipak is also a talented singer. Dipak handles our On Set, Pre and Post production scenarios.",
+      "image": "/assets/team-dipak.webp"
+    }
+  ],
+  "vision": [
+    {
+      "label": "Our philosophy",
+      "title": "We challenge the accepted.",
+      "paragraphs": [
+        "We explore what people hesitate to say. We create stories that reveal the unseen corners of life."
+      ]
+    },
+    {
+      "label": "Our vision",
+      "title": "Cinema is reflection.",
+      "paragraphs": [
+        "We believe cinema is not just entertainment  -  it is reflection. It is the courage to ask why. It is the honesty to reveal what often remains unspoken.",
+        "Our films blend realism, emotion, and subtle symbolism, stories that linger long after the screen fades to black."
+      ]
+    }
+  ],
+  "story": "At Riyers Films, we believe the best stories don’t end when the screen goes dark. They stay with you in your thoughts, your conversations, and sometimes even change the way you perceive the world. That’s why we create films about people, relationships, memories, and the quiet moments that shape our lives.",
+  "spotlight": [
+    "Some sunsets don’t mark an end, but a new beginning.",
+    "A lonely, retired professor discovers an unexpected connection in an art class, reminding him that life can still offer new beginnings. Directed by Shreya Rastogi, the film explores companionship, rediscovery and the quiet beauty of second chances."
+  ],
+  "awards": [
+    "A proud moment for our entire team!",
+    "Our film “After the Sunset,” directed by Ms. Shreya Rastogi, won two prestigious awards at the 8th Haryana International Film Festival (HIFF) 2026:",
+    "The festival, organized by the Sanskriti Society for Art and Cultural Development, was held at Kurukshetra University, Haryana, India, and concluded on March 28, 2026.",
+    "A wonderful recognition of our team's passion, dedication and collective creative efforts. Heartfelt congratulations to the entire cast and crew who brought this story to life.",
+    "Celebrating the spirit of independent cinema and the power of storytelling!"
+  ],
+  "socials": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/riyersfilms"
+    },
+    {
+      "label": "YouTube",
+      "url": "https://www.youtube.com/riyersfilms"
+    },
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/riyersfilms"
+    },
+    {
+      "label": "IMDb profile",
+      "url": "https://www.imdb.com/name/nm6645181/?ref_=ext_shr_lnk"
+    }
+  ]
+}

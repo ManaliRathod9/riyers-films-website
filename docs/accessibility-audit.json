@@ -1,0 +1,169 @@
+[
+  {
+    "width": 1440,
+    "route": "/",
+    "violations": []
+  },
+  {
+    "width": 1440,
+    "route": "/films",
+    "violations": []
+  },
+  {
+    "width": 1440,
+    "route": "/about",
+    "violations": []
+  },
+  {
+    "width": 1440,
+    "route": "/awards",
+    "violations": []
+  },
+  {
+    "width": 1440,
+    "route": "/watch",
+    "violations": []
+  },
+  {
+    "width": 1440,
+    "route": "/contact",
+    "violations": []
+  },
+  {
+    "width": 1440,
+    "route": "/archive",
+    "violations": []
+  },
+  {
+    "width": 1440,
+    "route": "/films/diplopiia",
+    "violations": []
+  },
+  {
+    "width": 1440,
+    "route": "/films/after-the-sunset",
+    "violations": []
+  },
+  {
+    "width": 1440,
+    "route": "/films/sunderkand",
+    "violations": []
+  },
+  {
+    "width": 1440,
+    "route": "/films/vaasta",
+    "violations": []
+  },
+  {
+    "width": 1440,
+    "route": "/films/loop",
+    "violations": []
+  },
+  {
+    "width": 1440,
+    "route": "/films/anita-i",
+    "violations": []
+  },
+  {
+    "width": 1440,
+    "route": "/films/the-tin-of-biscuits",
+    "violations": []
+  },
+  {
+    "width": 1440,
+    "route": "/films/main-tum-aur-hum",
+    "violations": []
+  },
+  {
+    "width": 390,
+    "route": "/",
+    "violations": []
+  },
+  {
+    "width": 390,
+    "route": "/films",
+    "violations": []
+  },
+  {
+    "width": 390,
+    "route": "/about",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "description": "Elements must meet minimum color contrast ratio thresholds",
+        "nodes": [
+          [
+            "#about-team > header > .eyebrow"
+          ],
+          [
+            ".oMjiPq_profile:nth-child(1) > .oMjiPq_profileCopy > .oMjiPq_role"
+          ],
+          [
+            ".oMjiPq_profile:nth-child(1) > .oMjiPq_profileCopy > details > summary > span"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "route": "/awards",
+    "violations": []
+  },
+  {
+    "width": 390,
+    "route": "/watch",
+    "violations": []
+  },
+  {
+    "width": 390,
+    "route": "/contact",
+    "violations": []
+  },
+  {
+    "width": 390,
+    "route": "/archive",
+    "violations": []
+  },
+  {
+    "width": 390,
+    "route": "/films/diplopiia",
+    "violations": []
+  },
+  {
+    "width": 390,
+    "route": "/films/after-the-sunset",
+    "violations": []
+  },
+  {
+    "width": 390,
+    "route": "/films/sunderkand",
+    "violations": []
+  },
+  {
+    "width": 390,
+    "route": "/films/vaasta",
+    "violations": []
+  },
+  {
+    "width": 390,
+    "route": "/films/loop",
+    "violations": []
+  },
+  {
+    "width": 390,
+    "route": "/films/anita-i",
+    "violations": []
+  },
+  {
+    "width": 390,
+    "route": "/films/the-tin-of-biscuits",
+    "violations": []
+  },
+  {
+    "width": 390,
+    "route": "/films/main-tum-aur-hum",
+    "violations": []
+  }
+]

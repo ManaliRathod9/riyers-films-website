@@ -1,0 +1,101 @@
+{
+  "date": "2026-11-28T02:35:25.432Z",
+  "results": [
+    {
+      "name": "hero visibly moves",
+      "ok": true,
+      "detail": "matrix(1.00078, 0, 0, 1.00078, 0, 1.42539) → matrix(1.01349, 0, 0, 1.01349, 0, -0.657338)"
+    },
+    {
+      "name": "hero observed for at least 15 seconds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero decorative control removed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero continues with stationary pointer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero continues on hover",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "carousel starts when visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "carousel completes two automatic cycles at 2.5 seconds",
+      "ok": false,
+      "detail": "0 → 3 → 6 → 2 → 5 → 0 → 3 → 7 → 2 → 5 → 0 → 4 → 7 → 2 → 5 → 0 → 4"
+    },
+    {
+      "name": "hover pauses autoplay",
+      "ok": false,
+      "detail": ""
+    },
+    {
+      "name": "leaving hover resumes autoplay",
+      "ok": false,
+      "detail": ""
+    },
+    {
+      "name": "next arrow advances",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "keyboard arrow navigates",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "carousel play/pause button pauses",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "carousel play/pause button resumes after hover ends",
+      "ok": false,
+      "detail": ""
+    },
+    {
+      "name": "carousel pauses outside viewport",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile swipe advances",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "autoplay resumes after touch",
+      "ok": false,
+      "detail": ""
+    },
+    {
+      "name": "reduced motion hides hero motion control",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "reduced motion disables carousel autoplay",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "browser console has no errors",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "consoleErrors": []
+}

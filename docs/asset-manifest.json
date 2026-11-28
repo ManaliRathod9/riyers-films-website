@@ -1,0 +1,485 @@
+[
+  {
+    "url": "https://riyersfilms.com/assets/official-logo.png",
+    "local": "public/assets/official-logo.png",
+    "status": "200",
+    "error": "",
+    "sha256": "47d7ea30908092484f5a6694e2001175776f1fbf923be11b9be183efdffcc505"
+  },
+  {
+    "url": "https://riyersfilms.com/assets/social-preview.jpg",
+    "local": "public/assets/social-preview.jpg",
+    "status": "200",
+    "error": "",
+    "sha256": "b7c70ef612570c0d2391e272112cb3cb7330834a41720d5c8eb7990a75a61fd5"
+  },
+  {
+    "url": "https://riyersfilms.com/assets/banner-diplopiia.webp",
+    "local": "public/assets/banner-diplopiia.webp",
+    "status": "200",
+    "error": "",
+    "sha256": "5371e3a1df18d2715b12fcba48936cce22ab7f2bf197b301c35aa45a17c25359"
+  },
+  {
+    "url": "https://riyersfilms.com/assets/film-diplopiia.webp",
+    "local": "public/assets/film-diplopiia.webp",
+    "status": "200",
+    "error": "",
+    "sha256": "3494d5e1daee01cf0583f77ca677511eaed9842b20a0d4270329e2620c8a236c"
+  },
+  {
+    "url": "https://riyersfilms.com/assets/film-after-sunset.webp",
+    "local": "public/assets/film-after-sunset.webp",
+    "status": "200",
+    "error": "",
+    "sha256": "c8cdb29eaf2b227e85eec07d739d278b875073c7c19237f2c98f978ce3458479"
+  },
+  {
+    "url": "https://riyersfilms.com/assets/sunderkand3-YBgL18wPx6ikr99Q.webp",
+    "local": "public/assets/sunderkand3-YBgL18wPx6ikr99Q.webp",
+    "status": "200",
+    "error": "",
+    "sha256": "83f4450a56336ffc7d9cd89463b57a288a82ca4e20d67ea5255718d1b3fd2084"
+  },
+  {
+    "url": "https://riyersfilms.com/assets/vaastabwposter-5-YX4WLX5z1GTbRr94.webp",
+    "local": "public/assets/vaastabwposter-5-YX4WLX5z1GTbRr94.webp",
+    "status": "200",
+    "error": "",
+    "sha256": "ed5425d5d4b5013a472db6980f1cbd677a2da31ee82955d060fab4f608599629"
+  },
+  {
+    "url": "https://riyersfilms.com/assets/avtar-gill.webp",
+    "local": "public/assets/avtar-gill.webp",
+    "status": "200",
+    "error": "",
+    "sha256": "d71ec645205646275abf249c3764b888d623f578ee13ecefe602bf5f017cfb38"
+  },
+  {
+    "url": "https://riyersfilms.com/assets/best-short-film---haryana-international-film-festival---2026-2-wf5R5qRbtRvmeBow.webp",
+    "local": "public/assets/best-short-film---haryana-international-film-festival---2026-2-wf5R5qRbtRvmeBow.webp",
+    "status": "200",
+    "error": "",
+    "sha256": "4e6ed2585cbbbf59734d35998fbe72c821e858e85a14e4a3cea3299b41611fac"
+  },
+  {
+    "url": "https://riyersfilms.com/assets/stories-that-stay.webp",
+    "local": "public/assets/stories-that-stay.webp",
+    "status": "200",
+    "error": "",
+    "sha256": "2c74973a0bef1cbaf65ae54663c46fd70fa19440a6f639ef9c14b7215f9ca356"
+  },
+  {
+    "url": "https://riyersfilms.com/videos/diplopiia-teaser.mp4",
+    "local": "public/videos/diplopiia-teaser.mp4",
+    "status": "200",
+    "error": "",
+    "sha256": "2f4f60dc9b174699ffdd85705db65f8574629c7a7fa1c8683d96e33bf7956d0a"
+  },
+  {
+    "url": "https://riyersfilms.com/assets/film-loop.webp",
+    "local": "public/assets/film-loop.webp",
+    "status": "200",
+    "error": "",
+    "sha256": "c148372bf34c776388445ea5b235af59abe1152ea3db023012ac9841f8a3252f"
+  },
+  {
+    "url": "https://riyersfilms.com/assets/film-anita.webp",
+    "local": "public/assets/film-anita.webp",
+    "status": "200",
+    "error": "",
+    "sha256": "78d5f69a9054e2fa67f478dbb99f076de007971b2f1f5e89ecc693b3213a5663"
+  },
+  {
+    "url": "https://riyersfilms.com/assets/film-tin.webp",
+    "local": "public/assets/film-tin.webp",
+    "status": "200",
+    "error": "",
+    "sha256": "62c0c98c78552ea64b4e1d8cc2a29ff517421bf8ede924ce2582fd04d54e2229"
+  },
+  {
+    "url": "https://riyersfilms.com/assets/film-main-tum.webp",
+    "local": "public/assets/film-main-tum.webp",
+    "status": "200",
+    "error": "",
+    "sha256": "64fe7afe8bc2fe7db4d497adc9dfe51b4f9e0acaa7b1dc8b6dbec1da502f6064"
+  },
+  {
+    "url": "https://riyersfilms.com/assets/team-about2.webp",
+    "local": "public/assets/team-about2.webp",
+    "status": "200",
+    "error": "",
+    "sha256": "475b70b37e8c1c6ad63ff90adcdd74397f17d54ef2edc592625bce06bc211d02"
+  },
+  {
+    "url": "https://riyersfilms.com/assets/team-satish.webp",
+    "local": "public/assets/team-satish.webp",
+    "status": "200",
+    "error": "",
+    "sha256": "85c1677db10fcd86471399c1be9d28215353e101d6e6eb76961a2fdba8e9584e"
+  },
+  {
+    "url": "https://riyersfilms.com/assets/team-shreya.webp",
+    "local": "public/assets/team-shreya.webp",
+    "status": "200",
+    "error": "",
+    "sha256": "d3cf8f96a8a24c9dba7d9e68432f8148a14c43eb825277e3c00504c11a64e6a8"
+  },
+  {
+    "url": "https://riyersfilms.com/assets/team-dipak.webp",
+    "local": "public/assets/team-dipak.webp",
+    "status": "200",
+    "error": "",
+    "sha256": "89c87ea6e26505cfb81dac62e059f0a93ba24dc0aeb6aed42c13460242c2d7b5"
+  },
+  {
+    "url": "https://riyersfilms.com/assets/awards-shreya.webp",
+    "local": "public/assets/awards-shreya.webp",
+    "status": "200",
+    "error": "",
+    "sha256": "9a1f9cfbef8c2eb6194dcd8e4662c5ecfb27d5a3424f63ef64dbbc772f4b7c4a"
+  },
+  {
+    "url": "https://riyersfilms.com/assets/awards-avtar-shreya.webp",
+    "local": "public/assets/awards-avtar-shreya.webp",
+    "status": "200",
+    "error": "",
+    "sha256": "e019419d48d3934d9af641d01534d599afa6953802dc6755ab96565165fa2663"
+  },
+  {
+    "url": "https://riyersfilms.com/assets/awards-sea.webp",
+    "local": "public/assets/awards-sea.webp",
+    "status": "200",
+    "error": "",
+    "sha256": "03734214661f55aa593df3a1800c90c915db686cbce7804428b596631061ad49"
+  },
+  {
+    "url": "https://riyersfilms.com/assets/diplopia_poster.webp",
+    "local": "public/assets/diplopia_poster.webp",
+    "status": "200",
+    "error": "",
+    "sha256": "a669c1a195309172e5543cc835b5a7d4ba4eb15a9b7c20b381fc60109b2fc7e4"
+  },
+  {
+    "url": "https://riyersfilms.com/assets/contact-sunderkand.webp",
+    "local": "public/assets/contact-sunderkand.webp",
+    "status": "200",
+    "error": "",
+    "sha256": "43cdbd96bbc6aec5f020db1cb86a62d08761e34957acef2427124f52ab636d6f"
+  },
+  {
+    "url": "https://riyersfilms.com/assets/diplopiia-wide.webp",
+    "local": "public/assets/diplopiia-wide.webp",
+    "status": "200",
+    "error": "",
+    "sha256": "81369f602bcbd34d0f8c736471672281d6cd22dd1906054e261edef08bc3d1bb"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1000,fit=crop/YyvE5kPLOqCMv660/tn2-copy_film-9BevXVW2DCrmD92I.png",
+    "local": "public/assets/legacy/7dff7550-tn2-copy_film-9BevXVW2DCrmD92I.png",
+    "status": "200",
+    "error": "",
+    "sha256": "412fd7635c556e9dd69c0c23deb81fbc8fa64f4952b0dc3a99eb50bdb412c7c3"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=524,fit=crop/YyvE5kPLOqCMv660/tn2-copy_film-9BevXVW2DCrmD92I.png",
+    "local": "public/assets/legacy/8a76d954-tn2-copy_film-9BevXVW2DCrmD92I.png",
+    "status": "200",
+    "error": "",
+    "sha256": "a93f1fa23103bf48c34591bbb3c2ef85bb59b5a07e1e667299d7d3d81079cd51"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=577,fit=crop/YyvE5kPLOqCMv660/tn2-copy-2-Ec9w1JX3ajasEQOW.png",
+    "local": "public/assets/legacy/77079880-tn2-copy-2-Ec9w1JX3ajasEQOW.png",
+    "status": "200",
+    "error": "",
+    "sha256": "88c6446843b6c89c393980b80531723e66f0b7e41a4378527fc1ff61ac17f7d5"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=1406,fit=crop/YyvE5kPLOqCMv660/tn2-copy_film-9BevXVW2DCrmD92I.png",
+    "local": "public/assets/legacy/f1f0dc68-tn2-copy_film-9BevXVW2DCrmD92I.png",
+    "status": "200",
+    "error": "",
+    "sha256": "dbda272dd62a72d827bc3710482eab2904084e2c9e8feae9dec5698296ea7cb3"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/YyvE5kPLOqCMv660/logo2-m7VqZkLJn4H7lX76.png",
+    "local": "public/assets/legacy/aac96f4e-logo2-m7VqZkLJn4H7lX76.png",
+    "status": "200",
+    "error": "",
+    "sha256": "5282a2345c6a89a5b12a5b6dba8f611dbd8bd1b81b941e0a9c63279e780848d8"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=811,fit=crop/YyvE5kPLOqCMv660/tn2-copy-2-Ec9w1JX3ajasEQOW.png",
+    "local": "public/assets/legacy/f4d5ee0c-tn2-copy-2-Ec9w1JX3ajasEQOW.png",
+    "status": "200",
+    "error": "",
+    "sha256": "e63b440981a76108bdad60d7e57381e5dc0841147a722035bca69f9feb49a6e9"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=16,h=16,fit=crop,f=png/YyvE5kPLOqCMv660/img_0156-YNq9oXWOLatnDK05.JPG",
+    "local": "public/assets/legacy/f4eeeb68-img_0156-YNq9oXWOLatnDK05.JPG",
+    "status": "200",
+    "error": "",
+    "sha256": "b6c0b74954142a77bb119298c9178aabc5fdd3b32d545a65a34ddad66f6ea7ba"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=180,h=180,fit=crop,f=png/YyvE5kPLOqCMv660/img_0156-YNq9oXWOLatnDK05.JPG",
+    "local": "public/assets/legacy/1d3bc764-img_0156-YNq9oXWOLatnDK05.JPG",
+    "status": "200",
+    "error": "",
+    "sha256": "6f5720521618073290e646661ac82a1ae123bad5747ea0429aa93fb7d4d04197"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=192,h=192,fit=crop,f=png/YyvE5kPLOqCMv660/img_0156-YNq9oXWOLatnDK05.JPG",
+    "local": "public/assets/legacy/2fe5378a-img_0156-YNq9oXWOLatnDK05.JPG",
+    "status": "200",
+    "error": "",
+    "sha256": "d0b26303abf9b5f3aaf8a5ef57c07aea3b5e1d30705e3502b1337f6de40e2ce9"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,h=1081,fit=crop/YyvE5kPLOqCMv660/tn2-copy-2-Ec9w1JX3ajasEQOW.png",
+    "local": "public/assets/legacy/464153c7-tn2-copy-2-Ec9w1JX3ajasEQOW.png",
+    "status": "200",
+    "error": "",
+    "sha256": "d1c3013f80119afd9709af65fa7269e47983a897b799d59b46d4b72ab014473d"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=2800,h=1431,fit=crop/YyvE5kPLOqCMv660/tn2-copy_film-9BevXVW2DCrmD92I.png",
+    "local": "public/assets/legacy/4f8d0cef-tn2-copy_film-9BevXVW2DCrmD92I.png",
+    "status": "200",
+    "error": "",
+    "sha256": "6d8d0b0ad54f9c45dcdf1a7005bc728e6881f0b1c4f0af4c79d7f21879cb23b2"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=2800,h=1577,fit=crop/YyvE5kPLOqCMv660/tn2-copy-2-Ec9w1JX3ajasEQOW.png",
+    "local": "public/assets/legacy/1bc66d6e-tn2-copy-2-Ec9w1JX3ajasEQOW.png",
+    "status": "200",
+    "error": "",
+    "sha256": "d1c3013f80119afd9709af65fa7269e47983a897b799d59b46d4b72ab014473d"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=32,h=32,fit=crop,f=png/YyvE5kPLOqCMv660/img_0156-YNq9oXWOLatnDK05.JPG",
+    "local": "public/assets/legacy/ce84f9f3-img_0156-YNq9oXWOLatnDK05.JPG",
+    "status": "200",
+    "error": "",
+    "sha256": "08889dd769abc55685ca6d8bbd0ed997155ac046fe2749c14233bca38f44db08"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,fit=crop/YyvE5kPLOqCMv660/anita2-copy-A854X8QlxziyN2pa.JPG",
+    "local": "public/assets/legacy/94626d1c-anita2-copy-A854X8QlxziyN2pa.JPG",
+    "status": "200",
+    "error": "",
+    "sha256": "6a84d40bfbac16fcb92cd434cbe11bb4198fd7c8d246a611f51533b6db049fd9"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,fit=crop/YyvE5kPLOqCMv660/img_7801-AGBn8QMbRDSRGaOx.jpg",
+    "local": "public/assets/legacy/76c8d372-img_7801-AGBn8QMbRDSRGaOx.jpg",
+    "status": "200",
+    "error": "",
+    "sha256": "bd8e3802091975dc377f2ff1486c01e4f7736dc67ef3080f5604452989de6297"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,fit=crop/YyvE5kPLOqCMv660/logo2-m7VqZkLJn4H7lX76.png",
+    "local": "public/assets/legacy/f7c14b7d-logo2-m7VqZkLJn4H7lX76.png",
+    "status": "200",
+    "error": "",
+    "sha256": "52f396305e11599617c985c4d04880ecc462e28afe8f9fd5d1d759e0fdefc46e"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,fit=crop/YyvE5kPLOqCMv660/loopposter-YD0yD5orgNhl48yj.JPEG",
+    "local": "public/assets/legacy/a269a2cb-loopposter-YD0yD5orgNhl48yj.JPEG",
+    "status": "200",
+    "error": "",
+    "sha256": "539f546e0a03512323a5504b83d2c5ab33d8c097487f38f0e85fd4935e14fa51"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,fit=crop/YyvE5kPLOqCMv660/poster4-copy-2-QUc0TNUuxHGEy6GE.jpg",
+    "local": "public/assets/legacy/c4ff5066-poster4-copy-2-QUc0TNUuxHGEy6GE.jpg",
+    "status": "200",
+    "error": "",
+    "sha256": "8c83f846bd3b7548b7282bd832b4a5ccf7d22bd188d6ff8b2de4d28f3fd9822e"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,fit=crop/YyvE5kPLOqCMv660/poster6-copy-Q6RI6JcsqAbyk7cO.jpg",
+    "local": "public/assets/legacy/9c17ed32-poster6-copy-Q6RI6JcsqAbyk7cO.jpg",
+    "status": "200",
+    "error": "",
+    "sha256": "5cb7bcb6bf98b80e62e69669b0100b833f76426690cebe09fd1ec369dab8474d"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,fit=crop/YyvE5kPLOqCMv660/sunderkand_poster-dOqrE7XXJjtyL7Jo.jpg",
+    "local": "public/assets/legacy/133498f4-sunderkand_poster-dOqrE7XXJjtyL7Jo.jpg",
+    "status": "200",
+    "error": "",
+    "sha256": "3a9a82facc6facc436e8a47ff1023407d2df9d2cd12895271aecd8206df9bd14"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,fit=crop/YyvE5kPLOqCMv660/sunset04-NqMJJ2UyRxZMrJbR.jpg",
+    "local": "public/assets/legacy/7ac33eb5-sunset04-NqMJJ2UyRxZMrJbR.jpg",
+    "status": "200",
+    "error": "",
+    "sha256": "57ee3bf44bbadd2923ffc3b3c44ebb4afbb33da7d57eb1b8a02863e69dd86ed2"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,fit=crop/YyvE5kPLOqCMv660/tinofbiscuits-PxOEHBHmNpkYdb9v.jpg",
+    "local": "public/assets/legacy/a717b80d-tinofbiscuits-PxOEHBHmNpkYdb9v.jpg",
+    "status": "200",
+    "error": "",
+    "sha256": "0b785f7c9b3616cf821b313b5456a01ff23768b28567070f9130c54ed953ff9d"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,fit=crop/YyvE5kPLOqCMv660/vaastabwposter-5-YX4WLX5z1GTbRr94.jpg",
+    "local": "public/assets/legacy/50adb3fe-vaastabwposter-5-YX4WLX5z1GTbRr94.jpg",
+    "status": "200",
+    "error": "",
+    "sha256": "8bf0ea522d064e126c15befa970352800c6ca47e24292edbd4b49cd967ba258e"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=193,fit=crop/YyvE5kPLOqCMv660/tn2-copy_film-9BevXVW2DCrmD92I.png",
+    "local": "public/assets/legacy/d4edf4df-tn2-copy_film-9BevXVW2DCrmD92I.png",
+    "status": "200",
+    "error": "",
+    "sha256": "86ebc93d3b37e66122fd2dd53ec1b9e404e1d8721f880c605b2528a7786894ea"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=212,fit=crop/YyvE5kPLOqCMv660/tn2-copy-2-Ec9w1JX3ajasEQOW.png",
+    "local": "public/assets/legacy/3d8d7614-tn2-copy-2-Ec9w1JX3ajasEQOW.png",
+    "status": "200",
+    "error": "",
+    "sha256": "7795892c089f97db07737489e14e1033039bad475b11d7a8af5d53fe05d37277"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=366,fit=crop/YyvE5kPLOqCMv660/tn2-copy_film-9BevXVW2DCrmD92I.png",
+    "local": "public/assets/legacy/35755d6d-tn2-copy_film-9BevXVW2DCrmD92I.png",
+    "status": "200",
+    "error": "",
+    "sha256": "ecee9e32230bec323202eca4f78cd2afb0cdc6fc152b4b4f81a6b0ba057b8b2a"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=crop/YyvE5kPLOqCMv660/anita2-copy-A854X8QlxziyN2pa.JPG",
+    "local": "public/assets/legacy/89682607-anita2-copy-A854X8QlxziyN2pa.JPG",
+    "status": "200",
+    "error": "",
+    "sha256": "de36262fd939ce4585f6cde31f7d0cc0572d429a280cf24889b5c8be3f241fb3"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=crop/YyvE5kPLOqCMv660/img_7801-AGBn8QMbRDSRGaOx.jpg",
+    "local": "public/assets/legacy/d065d295-img_7801-AGBn8QMbRDSRGaOx.jpg",
+    "status": "200",
+    "error": "",
+    "sha256": "94bfdfe27fd97803a8de313fd5821f6fbfa818e3b0913ad2941a7e3f5a314754"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=crop/YyvE5kPLOqCMv660/loopposter-YD0yD5orgNhl48yj.JPEG",
+    "local": "public/assets/legacy/3580271a-loopposter-YD0yD5orgNhl48yj.JPEG",
+    "status": "200",
+    "error": "",
+    "sha256": "78d3a9f51198d5dbf688e65d4173bf754a84bbebdd3deb26e148fb4540453647"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=crop/YyvE5kPLOqCMv660/poster4-copy-2-QUc0TNUuxHGEy6GE.jpg",
+    "local": "public/assets/legacy/f58bd21e-poster4-copy-2-QUc0TNUuxHGEy6GE.jpg",
+    "status": "200",
+    "error": "",
+    "sha256": "e6b406e1e97e71165f3af86cb35613579cd429e43510653f246365b934941a87"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=crop/YyvE5kPLOqCMv660/poster6-copy-Q6RI6JcsqAbyk7cO.jpg",
+    "local": "public/assets/legacy/e4d92415-poster6-copy-Q6RI6JcsqAbyk7cO.jpg",
+    "status": "200",
+    "error": "",
+    "sha256": "9b1ae6fe39c4aa38893b9854cba64d33c9ddc1f5f7552f8ee0f1cc55aba05dc3"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=crop/YyvE5kPLOqCMv660/sunderkand_poster-dOqrE7XXJjtyL7Jo.jpg",
+    "local": "public/assets/legacy/8eb20c69-sunderkand_poster-dOqrE7XXJjtyL7Jo.jpg",
+    "status": "200",
+    "error": "",
+    "sha256": "c4552e66f44b44a7d23feac832b8371d3313457cdc4c1c2ae4e399d3f56fce96"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=crop/YyvE5kPLOqCMv660/sunset04-NqMJJ2UyRxZMrJbR.jpg",
+    "local": "public/assets/legacy/8dccd1b8-sunset04-NqMJJ2UyRxZMrJbR.jpg",
+    "status": "200",
+    "error": "",
+    "sha256": "2be4907eb251d018998bd7e60a9070b94df7bf6bb64efec9ceffaebc56bdd4e4"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=crop/YyvE5kPLOqCMv660/tinofbiscuits-PxOEHBHmNpkYdb9v.jpg",
+    "local": "public/assets/legacy/f6ef2225-tinofbiscuits-PxOEHBHmNpkYdb9v.jpg",
+    "status": "200",
+    "error": "",
+    "sha256": "cd0b65f06439eb2ba3410820cc4ac71692ac467d9d3c8df5e6441aa7e1eb9c5a"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=crop/YyvE5kPLOqCMv660/vaastabwposter-5-YX4WLX5z1GTbRr94.jpg",
+    "local": "public/assets/legacy/8383304e-vaastabwposter-5-YX4WLX5z1GTbRr94.jpg",
+    "status": "200",
+    "error": "",
+    "sha256": "26ef039f7016bc7824e04336382ed248198f37552322d2ba3499bc2619887348"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=393,fit=crop/YyvE5kPLOqCMv660/tn2-copy_film-9BevXVW2DCrmD92I.png",
+    "local": "public/assets/legacy/b8191138-tn2-copy_film-9BevXVW2DCrmD92I.png",
+    "status": "200",
+    "error": "",
+    "sha256": "7c7b58b35424d38fbede80406f7134b74be2ce013dc4e8e6131fa6bc0bcffcb4"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=432,fit=crop/YyvE5kPLOqCMv660/tn2-copy-2-Ec9w1JX3ajasEQOW.png",
+    "local": "public/assets/legacy/41dcf4c2-tn2-copy-2-Ec9w1JX3ajasEQOW.png",
+    "status": "200",
+    "error": "",
+    "sha256": "bd8fed199e13f6dd47be649e79189051f7ca4b1a49a304dbf566906dc80e4005"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=433,fit=crop/YyvE5kPLOqCMv660/tn2-copy-2-Ec9w1JX3ajasEQOW.png",
+    "local": "public/assets/legacy/ca14b7f2-tn2-copy-2-Ec9w1JX3ajasEQOW.png",
+    "status": "200",
+    "error": "",
+    "sha256": "a98e2367c655b12c15bfa034b8745c6bfcdc0f2a432b875eab67a9da219ad2f1"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=600,fit=crop/YyvE5kPLOqCMv660/tn2-copy-2-Ec9w1JX3ajasEQOW.png",
+    "local": "public/assets/legacy/3edf0ce9-tn2-copy-2-Ec9w1JX3ajasEQOW.png",
+    "status": "200",
+    "error": "",
+    "sha256": "f9a879690c13f527a6b2345464c6e60e6287fca8bb261b9a681c221df1e286a2"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=749,fit=crop/YyvE5kPLOqCMv660/tn2-copy_film-9BevXVW2DCrmD92I.png",
+    "local": "public/assets/legacy/070ee496-tn2-copy_film-9BevXVW2DCrmD92I.png",
+    "status": "200",
+    "error": "",
+    "sha256": "84e56fd7ced6c1f76662ff94e2c6f25b70436f059d119c835185ada8b18c927d"
+  },
+  {
+    "url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=750,fit=crop/YyvE5kPLOqCMv660/tn2-copy_film-9BevXVW2DCrmD92I.png",
+    "local": "public/assets/legacy/bbcb5110-tn2-copy_film-9BevXVW2DCrmD92I.png",
+    "status": "200",
+    "error": "",
+    "sha256": "b878749dec20cb40d2c3ee88b96d69332837225d3b113548896d6014b9bca079"
+  },
+  {
+    "url": "https://i.ytimg.com/vi/KgHuyToOFB4/hqdefault.jpg",
+    "local": "public/assets/legacy/f6601dd0-hqdefault.jpg",
+    "status": "200",
+    "error": "",
+    "sha256": "a308905097006b16f3b082420ee161c897b3ef84ebe3782fc821053974b6f03e"
+  },
+  {
+    "url": "https://i.ytimg.com/vi_webp/KgHuyToOFB4/hqdefault.webp",
+    "local": "public/assets/legacy/22d685db-hqdefault.webp",
+    "status": "200",
+    "error": "",
+    "sha256": "b023e8e79a3518560d08a2849e5ce3ea92e4bf10c9a38e5b53d211ead8578151"
+  },
+  {
+    "url": "https://assets.zyrosite.com/YyvE5kPLOqCMv660/loopbackdrop-MHvda1sH7ftjHehy.jpg",
+    "local": "public/assets/legacy/2e79a101-loopbackdrop-MHvda1sH7ftjHehy.jpg",
+    "status": "200",
+    "error": "",
+    "sha256": "35526d8ec0ba990649be9d48e5c53084a0dffd02d7ccc2a3e6c6ab91d9940230"
+  }
+]

@@ -1,0 +1,176 @@
+[
+  {
+    "path": "/",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "path": "/films",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "path": "/about",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "path": "/awards",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "path": "/watch",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "path": "/contact",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "path": "/archive",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "path": "/films/diplopiia",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "path": "/films/after-the-sunset",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "path": "/films/sunderkand",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "path": "/films/vaasta",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "path": "/films/loop",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "path": "/films/anita-i",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "path": "/films/the-tin-of-biscuits",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "path": "/films/main-tum-aur-hum",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "path": "/sitemap.xml",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "path": "/robots.txt",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "path": "/index.html",
+    "status": 308,
+    "destination": "/",
+    "ok": true
+  },
+  {
+    "path": "/films.html",
+    "status": 308,
+    "destination": "/films",
+    "ok": true
+  },
+  {
+    "path": "/about.html",
+    "status": 308,
+    "destination": "/about",
+    "ok": true
+  },
+  {
+    "path": "/awards.html",
+    "status": 308,
+    "destination": "/awards",
+    "ok": true
+  },
+  {
+    "path": "/streams.html",
+    "status": 308,
+    "destination": "/watch",
+    "ok": true
+  },
+  {
+    "path": "/contact.html",
+    "status": 308,
+    "destination": "/contact",
+    "ok": true
+  },
+  {
+    "path": "/diplopiia.html",
+    "status": 308,
+    "destination": "/films/diplopiia",
+    "ok": true
+  },
+  {
+    "path": "/after-the-sunset.html",
+    "status": 308,
+    "destination": "/films/after-the-sunset",
+    "ok": true
+  },
+  {
+    "path": "/sunderkand.html",
+    "status": 308,
+    "destination": "/films/sunderkand",
+    "ok": true
+  },
+  {
+    "path": "/vaasta.html",
+    "status": 308,
+    "destination": "/films/vaasta",
+    "ok": true
+  },
+  {
+    "path": "/loop.html",
+    "status": 308,
+    "destination": "/films/loop",
+    "ok": true
+  },
+  {
+    "path": "/anita-i.html",
+    "status": 308,
+    "destination": "/films/anita-i",
+    "ok": true
+  },
+  {
+    "path": "/the-tin-of-biscuits.html",
+    "status": 308,
+    "destination": "/films/the-tin-of-biscuits",
+    "ok": true
+  },
+  {
+    "path": "/main-tum-aur-hum.html",
+    "status": 308,
+    "destination": "/films/main-tum-aur-hum",
+    "ok": true
+  },
+  {
+    "path": "/not-a-film",
+    "status": 404,
+    "ok": true
+  }
+]

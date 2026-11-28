@@ -1,0 +1,11 @@
+import rawFilms from './films.json';
+import site from './site.json';
+export {site};
+export type Film = typeof rawFilms[number];
+export const films: Film[] = rawFilms;
+export const episodes = [...films].filter(f=>f.episode).sort((a,b)=>(a.episode??0)-(b.episode??0));
+export const moods: Record<string,string[]> = {Love:['anita-i','main-tum-aur-hum'],Mystery:['diplopiia','vaasta'],Fear:['diplopiia','loop'],Nostalgia:['sunderkand','after-the-sunset'],Hope:['after-the-sunset'],'Human Connections':['anita-i','the-tin-of-biscuits','main-tum-aur-hum','after-the-sunset']};
+export const themes: Record<string,string> = {'diplopiia':'#732B39','after-the-sunset':'#8b623d','sunderkand':'#576a58','vaasta':'#53616f','loop':'#643549','anita-i':'#7d493b','the-tin-of-biscuits':'#746343','main-tum-aur-hum':'#465c71'};
+export const awardArt='/assets/best-short-film---haryana-international-film-festival---2026-2-wf5R5qRbtRvmeBow.webp';
+export const nav=[['Home','/'],['Films','/films'],['About','/about'],['Awards','/awards'],['Watch','/watch'],['Contact','/contact']];
+export const origin=process.env.NEXT_PUBLIC_SITE_URL || 'https://riyersfilms.com';
